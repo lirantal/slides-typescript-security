@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This presentation has moved to [`lirantal/talks/slides/typescript-security-fallacies`](https://github.com/lirantal/talks/tree/main/slides/typescript-security-fallacies).
+> Please use the new location for current materials, updates, issues, and contributions. This repository is retained as a read-only historical archive.
+
 # Welcome to [Slidev](https://github.com/slidevjs/slidev)!
 
 To start the slide show:
